@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3-Column Preview Card</title>
+  <style>
+    
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: hsl(0, 0%, 95%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+
+    .row {
+      display: flex;
+      max-width: 900px;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    .col {
+      flex: 1;
+      padding: 40px;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .col img {
+      width: 50px;
+      margin-bottom: 20px;
+    }
+
+    .col h2 {
+      text-transform: uppercase;
+      font-size: 24px;
+      margin-bottom: 15px;
+    }
+
+    .col p {
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 30px;
+      color: hsla(0, 0%, 100%, 0.85);
+    }
+
+    .col button {
+      background-color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 25px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+   
+    .col-1 {
+      background-color: hsl(31, 77%, 52%);
+    }
+
+    .col-2 {
+      background-color: hsl(184, 100%, 22%);
+    }
+
+    .col-3 {
+      background-color: hsl(179, 100%, 13%);
+    }
+
+    .col-1 button {
+      color: hsl(31, 77%, 52%);
+    }
+
+    .col-2 button {
+      color: hsl(184, 100%, 22%);
+    }
+
+    .col-3 button {
+      color: hsl(179, 100%, 13%);
+    }
+
+  
+    .col button:hover {
+      background: transparent;
+      color: white;
+      border: 2px solid white;
+    }
+
+   
+    @media (max-width: 768px) {
+      .row {
+        flex-direction: column;
+        max-width: 90%;
+      }
+
+      .col {
+        text-align: center;
+        align-items: center;
+      }
+
+      .col img {
+        margin-bottom: 15px;
+      }
+
+      .col button {
+        width: 150px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="row">
+    <div class="col col-1">
+      <img src="./images/icon-sedans.svg" alt="Sedans">
+      <h2>Sedans</h2>
+      <p>Choose a sedan for its affordability and excellent fuel economy. Ideal for cruising in the city or on your next road trip.</p>
+      <button>Learn More</button>
+    </div>
+
+    <div class="col col-2">
+      <img src="./images/icon-suvs.svg" alt="SUVs">
+      <h2>SUVs</h2>
+      <p>Take an SUV for its spacious interior, power, and versatility. Perfect for your next family vacation and off-road adventures.</p>
+      <button>Learn More</button>
+    </div>
+
+    <div class="col col-3">
+      <img src="./images/icon-luxury.svg" alt="Luxury">
+      <h2>Luxury</h2>
+      <p>Cruise in the best car brands without the bloated prices. Enjoy the enhanced comfort of a luxury rental and arrive in style.</p>
+      <button>Learn More</button>
+    </div>
+  </div>
+</body>
+</html>
